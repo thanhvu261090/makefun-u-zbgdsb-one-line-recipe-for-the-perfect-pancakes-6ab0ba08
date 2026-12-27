@@ -8,6 +8,12 @@ A single-sentence, cookable pancake recipe in at most 200 characters,
 built for the make.fun bounty
 `u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08`.
 
+## Finisher note
+
+Tall, tender and golden comes from restraint: keep the batter lumpy,
+rest it 10 minutes so the baking powder can work, fry medium-hot, and
+flip only when bubbles pop. Never press the stack down — lumps make fluff.
+
 ## Run
 
 ```bash

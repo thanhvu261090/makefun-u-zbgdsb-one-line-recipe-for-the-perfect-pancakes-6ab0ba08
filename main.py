@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""One-line recipe for the perfect pancakes (make.fun entry)."""
+"""One-line recipe for the perfect pancakes (make.fun entry).
+
+Finisher note: tall, tender and golden comes from restraint — a lumpy
+batter, a 10-minute rest so the baking powder can work, medium-hot heat,
+and flipping only when bubbles pop. Never press the stack down.
+Entry line unchanged.
+"""
 import os
 
 ENTRY = (
